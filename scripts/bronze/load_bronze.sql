@@ -16,7 +16,7 @@ Parameters:
 */
 TRUNCATE TABLE crm_cust_info;
 
-LOAD DATA LOCAL INFILE "C:/Users/ntani/OneDrive/Documents/10 docs/sql by Bara/sql-data-warehouse-project/datasets/source_crm/cust_info.csv"
+LOAD DATA LOCAL INFILE "insert file_path"
 INTO TABLE crm_cust_info
 	FIELDS TERMINATED BY ','
 	ENCLOSED BY '"'
@@ -27,7 +27,7 @@ INTO TABLE crm_cust_info
 TRUNCATE TABLE crm_prd_info; 
         
 TRUNCATE TABLE crm_prd_info; 
-LOAD DATA LOCAL INFILE "C:/Users/ntani/OneDrive/Documents/10 docs/sql by Bara/sql-data-warehouse-project/datasets/source_crm/prd_info.csv"
+LOAD DATA LOCAL INFILE "insert file_path"
 INTO TABLE crm_prd_info
 	FIELDS TERMINATED BY ','
 	ENCLOSED BY '"'
@@ -37,7 +37,7 @@ INTO TABLE crm_prd_info
 
 TRUNCATE TABLE crm_sales_details;
     
-LOAD DATA LOCAL INFILE "C:/Users/ntani/OneDrive/Documents/10 docs/sql by Bara/sql-data-warehouse-project/datasets/source_crm/sales_details.csv"
+LOAD DATA LOCAL INFILE "insert file_path"
 INTO TABLE crm_sales_details
 	FIELDS TERMINATED BY ','
 	ENCLOSED BY '"'
@@ -47,7 +47,7 @@ INTO TABLE crm_sales_details
 
 TRUNCATE TABLE erp_cust_az12;
     
-LOAD DATA LOCAL INFILE "C:/Users/ntani/OneDrive/Documents/10 docs/sql by Bara/sql-data-warehouse-project/datasets/source_erp/cust_az12.csv"
+LOAD DATA LOCAL INFILE "insert file_path"
 INTO TABLE erp_cust_az12
 	FIELDS TERMINATED BY ','
 	ENCLOSED BY '"'
@@ -57,7 +57,7 @@ INTO TABLE erp_cust_az12
 	
 TRUNCATE TABLE erp_loc_a101;
     
-LOAD DATA LOCAL INFILE "C:/Users/ntani/OneDrive/Documents/10 docs/sql by Bara/sql-data-warehouse-project/datasets/source_erp/loc_a101.csv"
+LOAD DATA LOCAL INFILE "insert file_path"
 INTO TABLE erp_loc_a101
 	FIELDS TERMINATED BY ','
 	ENCLOSED BY '"'
@@ -67,7 +67,7 @@ INTO TABLE erp_loc_a101
 
 TRUNCATE TABLE erp_px_cat_g1v2;
     
-LOAD DATA LOCAL INFILE "C:/Users/ntani/OneDrive/Documents/10 docs/sql by Bara/sql-data-warehouse-project/datasets/source_erp/px_cat_g1v2.csv"
+LOAD DATA LOCAL INFILE "insert file_path"
 INTO TABLE erp_px_cat_g1v2
 	FIELDS TERMINATED BY ','
 	ENCLOSED BY '"'
