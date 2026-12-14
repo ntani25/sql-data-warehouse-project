@@ -5,7 +5,7 @@ The Gold Layer is the business-level data representation, structured to support 
 
 ---
 
-### 1. **gold.dim_customers**
+### 1. **dw_gold.dim_customers**
 - **Purpose:** Stores customer details enriched with demographic and geographic data.
 - **Columns:**
 
@@ -19,12 +19,12 @@ The Gold Layer is the business-level data representation, structured to support 
 | country          | NVARCHAR(50)  | The country of residence for the customer (e.g., 'Australia').                               |
 | marital_status   | NVARCHAR(50)  | The marital status of the customer (e.g., 'Married', 'Single').                              |
 | gender           | NVARCHAR(50)  | The gender of the customer (e.g., 'Male', 'Female', 'n/a').                                  |
-| birthdate        | DATE          | The date of birth of the customer, formatted as YYYY-MM-DD (e.g., 1971-10-06).               |
+| birth_date        | DATE          | The date of birth of the customer, formatted as YYYY-MM-DD (e.g., 1971-10-06).               |
 | create_date      | DATE          | The date and time when the customer record was created in the system|
 
 ---
 
-### 2. **gold.dim_products**
+### 2. **dw_gold.dim_products**
 - **Purpose:** Provides information about the products and their attributes.
 - **Columns:**
 
@@ -44,7 +44,7 @@ The Gold Layer is the business-level data representation, structured to support 
 
 ---
 
-### 3. **gold.fact_sales**
+### 3. **dw_gold.fact_sales**
 - **Purpose:** Stores transactional sales data for analytical purposes.
 - **Columns:**
 
