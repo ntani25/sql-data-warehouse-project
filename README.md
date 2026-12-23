@@ -63,4 +63,4 @@ This project is licensed under the [MIT License](LICENSE). You are free to use, 
 
 ## About Me
 
-Hi there! I'm **Suh Nsutebu Ntani**. I am a Clinical Pharmacist, Researcher, and Data Ananlyst passionate about developing skills to become a Data Scientist!
+Hi there! I'm **Suh Nsutebu Ntani**. I am a Clinical Pharmacist, Researcher, and Data Analyst passionate about developing skills to become a Data Scientist!
